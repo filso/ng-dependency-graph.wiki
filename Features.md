@@ -7,3 +7,5 @@ Filtering by:
 * directed (arrows)
 
 ### Zoom / pan
+* zoom on scroll up / down
+* move with left mouse pressed down
